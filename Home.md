@@ -10,3 +10,8 @@ Welcome to the m-manoj-kumar wiki!
 
 #![](### https://images.app.goo.gl/AbBoqwDA8zpLpQu2A
 
+|sl.no| name | hobbies| place|
+|-----|------|--------|------|
+|  1. |sayam |reading| haveri|
+|  2. | sam  | gaming| hospet|
+|-----|------|-------|-------|
