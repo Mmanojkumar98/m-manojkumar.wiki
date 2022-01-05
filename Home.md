@@ -2,11 +2,11 @@ Welcome to the m-manoj-kumar wiki!
 
 #Topic - Engineering exploration
 
-#Name - |m manoj kumar|
-        |-------------|
+### Name - m manoj kumar
+        
 #Address - I stay in hospet Gandhi colony dam road 
 
-# hobbies - swimming, discovering, coding
+# # hobbies - swimming, discovering, coding
 
-#![](https://images.app.goo.gl/AbBoqwDA8zpLpQu2A
+#![](### https://images.app.goo.gl/AbBoqwDA8zpLpQu2A
 
