@@ -8,7 +8,6 @@ Welcome to the m-manoj-kumar wiki!
 
 # # hobbies - swimming, discovering, coding
 
-#![](### https://images.app.goo.gl/AbBoqwDA8zpLpQu2A
 
 |sl.no| name | hobbies| place|photo|
 |-----|------|--------|------|-----|
