@@ -6,8 +6,7 @@ Welcome to the m-manoj-kumar wiki!
         
 #Address - I stay in hospet Gandhi colony dam road 
 
-# # hobbies - swimming, discovering, coding... 
-![](https://images.app.goo.gl/AbBoqwDA8zpLpQu2A)
+# # hobbies - swimming, discovering, coding.
 
 
 |sl.no| name | hobbies| place|photo|
