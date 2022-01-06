@@ -12,5 +12,5 @@ Welcome to the m-manoj-kumar wiki!
 |sl.no| name | hobbies| place|photo|
 |-----|------|--------|------|-----|
 |  1. |rachit|reading |karwar|     |
-|  2. |manoj | gaming| hospet|![](https://images.app.goo.gl/AbBoqwDA8zpLpQu2A) |
-|  3. |pooja |-------|  gadag|![](https://photos.app.goo.gl/sYNUthJydkmKoK3p7) 
+|  2. |manoj | gaming| hospet|     |
+|  3. |      |-------|  gadag|
